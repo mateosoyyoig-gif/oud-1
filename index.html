@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Perfumes árabes originales en Patagonia. Larga duración, autenticidad garantizada. Elegí el tuyo y comprá por WhatsApp.">
+<title>Oud Del Sur — Perfumes Árabes Originales | Patagonia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+
+<!--
+  ╔══════════════════════════════════════════════════════╗
+  ║  OUD DEL SUR — LANDING DE ALTA CONVERSIÓN           ║
+  ║  Personalización necesaria:                          ║
+  ║  1. Reemplazar 5492920528440 por tu número de WhatsApp   ║
+  ║     Formato: 549XXXXXXXXXX (ej: 5492920123456)      ║
+  ║  2. Reemplazar imágenes de productos (las emojis    ║
+  ║     son placeholders — agregá URLs de tus fotos)    ║
+  ║  3. Actualizar precios y stock del catálogo         ║
+  ║  4. Reemplazar los testimonios con reales           ║
+  ╚══════════════════════════════════════════════════════╝
+-->
+
+<style>
+:root {
+  --bg:     #0C0A07;
+  --bg2:    #131009;
+  --bg3:    #1C1710;
+  --bg4:    #231E14;
+  --gold:   #C9A84C;
+  --gold2:  #E8C96A;
+  --cream:  #F0E6D0;
+  --muted:  #8A7D65;
+  --dim:    #4A4234;
+  --border: rgba(201,168,76,0.18);
+  --wa:     #25D366;
+  --wa-dk:  #1aad55;
+  --font-d: 'Cormorant Garamond', Georgia, serif;
+  --font-b: 'DM Sans', system-ui, sans-serif;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--cream);
+  font-family: var(--font-b);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1,h2,h3 { font-family: var(--font-d); font-weight: 400; line-height: 1.2; }
+h1 { font-size: clamp(2.4rem, 9vw, 3.2rem); }
+h2 { font-size: clamp(1.7rem, 5vw, 2.2rem); }
+h3 { font-size: 1.3rem; }
+p  { color: var(--muted); font-size: 15px; line-height: 1.7; }
+a  { text-decoration: none; }
+
+.sec { padding: 72px 24px; max-width: 480px; margin: 0 auto; }
+.center { text-align: center; }
+
+.label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.gold { color: var(--gold); }
+
+.divider {
+  width: 36px; height: 1px;
+  background: var(--gold);
+  margin: 18px auto;
+  opacity: 0.45;
+}
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-family: var(--font-b);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.btn-wa  { background: var(--wa); color: #fff; }
+.btn-wa:hover { background: var(--wa-dk); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(37,211,102,0.3); }
+
+.btn-gold { background: var(--gold); color: #0C0A07; font-weight: 600; }
+.btn-gold:hover { background: var(--gold2); transform: translateY(-1px); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--cream);
+  border: 1px solid var(--border);
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+.btn-full { width: 100%; }
+.btn-sm   { padding: 10px 14px; font-size: 12px; border-radius: 6px; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  background: rgba(12,10,7,0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-d);
+  font-size: 1.35rem;
+  color: var(--cream);
+  letter-spacing: 0.06em;
+}
+.logo span { color: var(--gold); }
+
+/* ── ANNOUNCEMENT BAR ── */
+.ann {
+  background: linear-gradient(90deg, #b08c34, var(--gold), #b08c34);
+  color: #0C0A07;
+  text-align: center;
+  padding: 9px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* ── HERO ── */
+#hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px 70px;
+  position: relative;
+  overflow: hidden;
+}
+
+#hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 45%, rgba(201,168,76,0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 30% at 20% 80%, rgba(201,168,76,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+#hero::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+.hero-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,168,76,0.08);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 7px 18px;
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.live-dot {
+  width: 7px; height: 7px;
+  background: var(--wa);
+  border-radius: 50%;
+  animation: blink 2s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%,100% { opacity:1; transform:scale(1); }
+  50%      { opacity:0.4; transform:scale(0.75); }
+}
+
+#hero h1 { margin-bottom: 20px; }
+#hero h1 em { font-style: italic; color: var(--gold); }
+
+#hero .sub {
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 320px;
+  margin: 0 auto 36px;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 290px;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-top: 54px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+  width: 100%;
+  max-width: 380px;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+  padding: 0 12px;
+}
+.stat + .stat { border-left: 1px solid var(--border); }
+
+.stat-n {
+  font-family: var(--font-d);
+  font-size: 1.7rem;
+  color: var(--gold);
+  display: block;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-l {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ── OBJECTIONS ── */
+#obj { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.obj-grid { display: flex; flex-direction: column; gap: 14px; margin-top: 32px; }
+
+.obj-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.obj-ico {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: rgba(201,168,76,0.1);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+}
+
+.obj-body h3 { font-size: 1rem; color: var(--cream); margin-bottom: 6px; }
+.obj-body p  { font-size: 13px; }
+.obj-body strong { color: var(--gold); font-weight: 500; }
+
+/* ── QUIZ ── */
+#quiz { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.quiz-box {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px 22px;
+}
+
+.quiz-prog {
+  display: flex; gap: 8px; margin-bottom: 26px;
+}
+.quiz-prog span {
+  flex:1; height: 3px; border-radius: 2px;
+  background: rgba(255,255,255,0.08);
+  transition: background 0.4s;
+}
+.quiz-prog .qp-done   { background: rgba(201,168,76,0.4); }
+.quiz-prog .qp-active { background: var(--gold); }
+
+.quiz-step { display: none; }
+.quiz-step.vis { display: block; animation: upIn 0.3s ease; }
+
+@keyframes upIn {
+  from { opacity:0; transform: translateY(10px); }
+  to   { opacity:1; transform: translateY(0); }
+}
+
+.q-title {
+  font-family: var(--font-d);
+  font-size: 1.45rem;
+  color: var(--cream);
+  margin-bottom: 22px;
+  line-height: 1.3;
+}
+
+.q-opts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.q-opt {
+  background: var(--bg2);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 12px;
+  padding: 18px 10px 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.q-opt:active, .q-opt.sel {
+  border-color: var(--gold);
+  background: rgba(201,168,76,0.09);
+}
+
+.q-ico  { font-size: 26px; display: block; margin-bottom: 8px; }
+.q-lbl  { font-size: 13px; color: var(--cream); font-weight: 500; display: block; }
+.q-sub  { font-size: 11px; color: var(--muted); display: block; margin-top: 2px; }
+
+/* Quiz result */
+.quiz-res { display: none; animation: upIn 0.4s ease; }
+.quiz-res.vis { display: block; }
+
+.res-badge {
+  display: inline-block;
+  background: rgba(201,168,76,0.12);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.res-name  { font-family: var(--font-d); font-size: 1.7rem; color: var(--cream); line-height: 1.2; }
+.res-brand { font-size: 13px; color: var(--muted); margin-top: 2px; margin-bottom: 14px; }
+.res-desc  { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 20px; padding: 0 2px; }
+.res-price { font-family: var(--font-d); font-size: 2rem; color: var(--gold); margin-bottom: 22px; }
+
+.quiz-back {
+  background: none; border: none;
+  color: var(--muted); font-size: 12px;
+  cursor: pointer; width: 100%;
+  margin-top: 12px; padding: 8px;
+  font-family: var(--font-b);
+  transition: color 0.2s;
+}
+.quiz-back:hover { color: var(--cream); }
+
+/* ── CATALOG ── */
+#cat { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.prod {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+}
+
+.prod-badge {
+  position: absolute; top: 8px; left: 8px;
+  font-size: 9px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 4px;
+}
+.pb-top  { background: rgba(201,168,76,0.88); color: #0C0A07; }
+.pb-hot  { background: rgba(192,57,43,0.88);  color: #fff; }
+.pb-new  { background: rgba(37,100,200,0.75); color: #fff; }
+
+.prod-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--bg2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3.5rem;
+  border-bottom: 1px solid var(--border);
+
+  /* Replace emoji with real product image like this:
+     background-image: url('URL_DE_TU_FOTO');
+     background-size: cover;
+     background-position: center;
+  */
+}
+
+.prod-info { padding: 12px 11px 14px; }
+.prod-brand { font-size: 9px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; }
+.prod-name  { font-family: var(--font-d); font-size: 1rem; color: var(--cream); margin: 3px 0 3px; line-height: 1.2; }
+.prod-fam   { font-size: 10px; color: var(--muted); margin-bottom: 10px; }
+.prod-price { font-family: var(--font-d); font-size: 1.1rem; color: var(--gold); margin-bottom: 10px; }
+
+.prod-btns { display: flex; flex-direction: column; gap: 7px; }
+
+.cat-more { text-align: center; margin-top: 24px; }
+.cat-more p { font-size: 13px; margin-bottom: 14px; }
+
+/* ── DECANTS ── */
+#decants { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.dec-card {
+  background: linear-gradient(145deg, rgba(201,168,76,0.07), rgba(201,168,76,0.02));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.dec-card h3 { font-size: 1.5rem; color: var(--cream); margin-bottom: 14px; }
+.dec-card > p { font-size: 14px; margin-bottom: 28px; }
+.dec-card strong { color: var(--gold); font-weight: 500; }
+
+.dec-steps {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 28px;
+}
+.dec-step { flex:1; }
+.ds-n {
+  width: 28px; height: 28px;
+  background: var(--gold); color: #0C0A07;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+  margin: 0 auto 8px;
+}
+.ds-l { font-size: 11px; color: var(--muted); line-height: 1.45; }
+
+/* ── FAQ ── */
+#faq { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.faq-item { border-bottom: 1px solid var(--border); }
+
+.faq-btn {
+  width: 100%;
+  background: none; border: none;
+  color: var(--cream);
+  font-size: 15px;
+  text-align: left;
+  padding: 18px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-b);
+  line-height: 1.4;
+}
+.faq-icon {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 300;
+  flex-shrink: 0;
+  transition: transform 0.3s;
+  line-height: 1;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+.faq-ans {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+}
+.faq-item.open .faq-ans {
+  max-height: 220px;
+  padding-bottom: 18px;
+}
+.faq-ans p { font-size: 14px; }
+.faq-ans strong { color: var(--cream); font-weight: 500; }
+
+/* ── TESTIMONIALS ── */
+#testi { padding: 60px 24px; max-width: 480px; margin: 0 auto; }
+
+.testi-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 20px;
+  margin-bottom: 12px;
+}
+.t-stars { color: var(--gold); font-size: 13px; margin-bottom: 12px; }
+.t-text  {
+  font-size: 14px; color: var(--cream);
+  line-height: 1.65; margin-bottom: 14px;
+  font-style: italic;
+}
+.t-author { display: flex; align-items: center; gap: 10px; }
+.t-avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(201,168,76,0.15);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; color: var(--gold); font-weight: 700;
+  flex-shrink: 0;
+}
+.t-name   { font-size: 13px; color: var(--cream); font-weight: 500; }
+.t-handle { font-size: 11px; color: var(--muted); }
+
+/* ── FINAL CTA ── */
+#fcta {
+  padding: 80px 24px 100px;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+#fcta h2 { margin-bottom: 14px; }
+#fcta > p { margin-bottom: 32px; }
+
+.fcta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--wa);
+  color: #fff;
+  padding: 18px 36px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.25s;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.25);
+}
+.fcta-btn:hover { background: var(--wa-dk); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(37,211,102,0.4); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  padding: 36px 24px;
+  text-align: center;
+}
+footer .logo { font-size: 1.2rem; display: block; margin-bottom: 16px; }
+footer p { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.footer-ig { color: var(--gold); font-size: 13px; margin-top: 16px; display: block; }
+.footer-cr { font-size: 10px; color: var(--dim); margin-top: 20px; }
+
+/* ── FLOATING WA ── */
+#wa-fab {
+  position: fixed; bottom: 22px; right: 20px; z-index: 99;
+  width: 58px; height: 58px;
+  background: var(--wa);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 22px rgba(37,211,102,0.4);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#wa-fab:hover { transform: scale(1.08); box-shadow: 0 7px 30px rgba(37,211,102,0.55); }
+#wa-fab svg { width: 30px; height: 30px; fill: white; }
+
+/* Scroll fade-in */
+.fadein { opacity: 0; transform: translateY(20px); transition: opacity 0.5s, transform 0.5s; }
+.fadein.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <div class="logo">Oud <span>Del Sur</span></div>
+  <a href="https://wa.me/5492920528440?text=Hola!+Quiero+conocer+sus+perfumes+%F0%9F%8C%99"
+     class="btn btn-wa" style="padding:9px 18px; font-size:13px; border-radius:30px;">
+    💬 WhatsApp
+  </a>
+</nav>
+<div style="height:60px;"></div>
+
+<!-- ─── ANNOUNCEMENT BAR ─── -->
+<div class="ann">
+  🎁 &nbsp;Comprá 2 perfumes y llevate una muestra gratis — Consultá por WhatsApp
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-live">
+    <span class="live-dot"></span>
+    Atención en vivo · Viedma, Patagonia
+  </div>
+
+  <h1>
+    Tu próximo perfume<br>
+    favorito<br>
+    <em>está a un mensaje</em>
+  </h1>
+
+  <p class="sub">
+    Perfumes árabes originales importados. De 8 a 24 horas de duración.
+    Te ayudamos a elegir el tuyo.
+  </p>
+
+  <div class="hero-ctas">
+    <a href="#quiz" class="btn btn-gold" style="font-size:15px; padding:16px 28px;">
+      ✨ Encontrá tu perfume
+    </a>
+    <a href="#cat" class="btn btn-ghost">
+      Ver catálogo completo
+    </a>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat">
+      <span class="stat-n">+200</span>
+      <span class="stat-l">Clientes</span>
+    </div>
+    <div class="stat">
+      <span class="stat-n">100%</span>
+      <span class="stat-l">Originales</span>
+    </div>
+    <div class="stat">
+      <span class="stat-n">24hs</span>
+      <span class="stat-l">Duración</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── OBJECTIONS ─── -->
+<section id="obj" class="fadein">
+  <div class="center">
+    <span class="label">Respondemos tus dudas antes de comprar</span>
+    <h2>Lo que todos preguntan<br><em>antes de animarse</em></h2>
+  </div>
+
+  <div class="obj-grid">
+
+    <div class="obj-card">
+      <div class="obj-ico">🎯</div>
+      <div class="obj-body">
+        <h3>¿Y si no me gusta el olor?</h3>
+        <p>Por eso ofrecemos <strong>muestras (decants)</strong> antes de comprar. Probás unos días y solo comprás si te enamorás. Además, el quiz te recomienda el tuyo según tu personalidad.</p>
+      </div>
+    </div>
+
+    <div class="obj-card">
+      <div class="obj-ico">💎</div>
+      <div class="obj-body">
+        <h3>¿Por qué vale lo que vale?</h3>
+        <p>Los perfumes árabes tienen el <strong>doble de concentración</strong> que los europeos. Duran 12 a 24 horas vs 3-4 de los de diseñador. Usás menos, dura más. El oud es uno de los <strong>ingredientes más caros del mundo</strong>.</p>
+      </div>
+    </div>
+
+    <div class="obj-card">
+      <div class="obj-ico">🔒</div>
+      <div class="obj-body">
+        <h3>¿Cómo sé que es original?</h3>
+        <p>Importamos con <strong>facturas y documentación oficial</strong>. Cada perfume tiene código de verificación. Podemos mostrarte fotos del proceso. Más de <strong>200 clientes</strong> en Patagonia nos avalan.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── QUIZ ─── -->
+<section id="quiz" class="fadein">
+  <div class="center">
+    <span class="label">Recomendación personalizada</span>
+    <h2>¿Cuál es<br><em>tu perfume ideal?</em></h2>
+    <p style="margin-top:10px;">Dos preguntas. Tu recomendación exacta.</p>
+  </div>
+
+  <div class="quiz-box" style="margin-top:32px;">
+
+    <!-- Progress bar -->
+    <div class="quiz-prog">
+      <span id="qp1" class="qp-active"></span>
+      <span id="qp2"></span>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="quiz-step vis" id="qs1">
+      <div class="q-title">¿Para quién buscás el perfume?</div>
+      <div class="q-opts">
+        <div class="q-opt" onclick="pick(this,'gen','hombre',2)">
+          <span class="q-ico">👨</span>
+          <span class="q-lbl">Para mí</span>
+          <span class="q-sub">Soy hombre</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'gen','mujer',2)">
+          <span class="q-ico">👩</span>
+          <span class="q-lbl">Para mí</span>
+          <span class="q-sub">Soy mujer</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'gen','reg-h',2)">
+          <span class="q-ico">🎁</span>
+          <span class="q-lbl">Es un regalo</span>
+          <span class="q-sub">Para hombre</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'gen','reg-m',2)">
+          <span class="q-ico">💝</span>
+          <span class="q-lbl">Es un regalo</span>
+          <span class="q-sub">Para mujer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="quiz-step" id="qs2">
+      <div class="q-title">¿Qué sensación querés transmitir?</div>
+      <div class="q-opts">
+        <div class="q-opt" onclick="pick(this,'est','fresco','res')">
+          <span class="q-ico">🌊</span>
+          <span class="q-lbl">Fresco</span>
+          <span class="q-sub">Limpio y ligero</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'est','intenso','res')">
+          <span class="q-ico">🔥</span>
+          <span class="q-lbl">Intenso</span>
+          <span class="q-sub">Poderoso e impactante</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'est','dulce','res')">
+          <span class="q-ico">🍯</span>
+          <span class="q-lbl">Dulce</span>
+          <span class="q-sub">Cálido y romántico</span>
+        </div>
+        <div class="q-opt" onclick="pick(this,'est','sofis','res')">
+          <span class="q-ico">✨</span>
+          <span class="q-lbl">Sofisticado</span>
+          <span class="q-sub">Maduro y elegante</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="quiz-res" id="qres">
+      <div class="center">
+        <div class="res-badge">Tu perfume ideal</div>
+        <div class="res-name"  id="r-name">—</div>
+        <div class="res-brand" id="r-brand">—</div>
+      </div>
+      <p class="res-desc" id="r-desc">—</p>
+      <div class="res-price center" id="r-price">—</div>
+      <a id="r-wa" href="#" class="btn btn-wa btn-full" style="font-size:15px; padding:17px;">
+        💬 Quiero este perfume
+      </a>
+      <button class="quiz-back" onclick="resetQuiz()">↩ Volver a hacer el quiz</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── CATALOG ─── -->
+<section id="cat" class="fadein">
+  <div class="center">
+    <span class="label">Catálogo disponible</span>
+    <h2>Los más elegidos</h2>
+    <p style="margin-top:8px; font-size:13px;">Todos originales importados · Stock limitado</p>
+  </div>
+
+  <div class="cat-grid">
+
+    <!-- PRODUCTO 1 — Actualizá nombre, marca, precio y la foto -->
+    <div class="prod">
+      <div class="prod-badge pb-top">⭐ Top</div>
+      <div class="prod-img">🏺</div>
+      <div class="prod-info">
+        <div class="prod-brand">Al Rehab</div>
+        <div class="prod-name">Amber Oud Gold</div>
+        <div class="prod-fam">Oriental · Amaderado</div>
+        <div class="prod-price">$79.999</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Amber+Oud+Gold+de+Al+Rehab+%24%2479.999+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Amber+Oud+Gold"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO 2 -->
+    <div class="prod">
+      <div class="prod-badge pb-hot">🔥 Más vendido</div>
+      <div class="prod-img">🫙</div>
+      <div class="prod-info">
+        <div class="prod-brand">Armaf</div>
+        <div class="prod-name">Club de Nuit Intense Man</div>
+        <div class="prod-fam">Amaderado · Ahumado</div>
+        <div class="prod-price">$74.000</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Club+de+Nuit+Intense+Man+de+Armaf+%24%2474.000+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Club+de+Nuit+Intense+Man"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO 3 -->
+    <div class="prod">
+      <div class="prod-img">⚗️</div>
+      <div class="prod-info">
+        <div class="prod-brand">Lattafa</div>
+        <div class="prod-name">Asad</div>
+        <div class="prod-fam">Fresco · Amaderado</div>
+        <div class="prod-price">$68.000</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Asad+de+Lattafa+%24%2468.000+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Asad+de+Lattafa"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO 4 -->
+    <div class="prod">
+      <div class="prod-badge pb-new">✨ Nuevo</div>
+      <div class="prod-img">🌹</div>
+      <div class="prod-info">
+        <div class="prod-brand">Swiss Arabian</div>
+        <div class="prod-name">Shaghaf Oud Aswad</div>
+        <div class="prod-fam">Oriental · Floral</div>
+        <div class="prod-price">$82.000</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Shaghaf+Oud+Aswad+%24%2482.000+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Shaghaf+Oud+Aswad"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO 5 -->
+    <div class="prod">
+      <div class="prod-img">🌿</div>
+      <div class="prod-info">
+        <div class="prod-brand">Ard Al Zaafaran</div>
+        <div class="prod-name">Bade'e Al Oud</div>
+        <div class="prod-fam">Oriental · Unisex</div>
+        <div class="prod-price">$65.000</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Bade%27e+Al+Oud+%24%2465.000+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Bade%27e+Al+Oud"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO 6 -->
+    <div class="prod">
+      <div class="prod-img">🏅</div>
+      <div class="prod-info">
+        <div class="prod-brand">Lattafa</div>
+        <div class="prod-name">Oud For Glory</div>
+        <div class="prod-fam">Oriental · Amaderado</div>
+        <div class="prod-price">$71.000</div>
+        <div class="prod-btns">
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+comprar+el+Oud+For+Glory+de+Lattafa+%24%2471.000+%F0%9F%8C%99"
+             class="btn btn-wa btn-sm">Comprar</a>
+          <a href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+el+Oud+For+Glory"
+             class="btn btn-ghost btn-sm">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cat-more">
+    <p>¿No encontrás lo que buscás? Tenemos más en stock.</p>
+    <a href="https://wa.me/5492920528440?text=Hola!+Quiero+ver+el+cat%C3%A1logo+completo+%F0%9F%8C%99"
+       class="btn btn-ghost">Ver catálogo completo por WhatsApp</a>
+  </div>
+</section>
+
+<!-- ─── DECANTS ─── -->
+<section id="decants" class="fadein">
+  <div class="dec-card">
+    <div style="font-size:3rem; margin-bottom:12px;">🧪</div>
+    <span class="label" style="margin-bottom:8px;">Novedad · Reducí el riesgo de compra</span>
+    <h3>¿No sabés si te va a gustar?<br>Probá primero</h3>
+    <p>Ofrecemos <strong>decants</strong> — pequeñas muestras de 2 a 5ml del perfume que te interesa. Usalas unos días y si te enamorás, comprás la botella completa. Sin presión, sin riesgo.</p>
+
+    <div class="dec-steps">
+      <div class="dec-step">
+        <div class="ds-n">1</div>
+        <div class="ds-l">Elegís el perfume que te llama</div>
+      </div>
+      <div class="dec-step">
+        <div class="ds-n">2</div>
+        <div class="ds-l">Pedís tu muestra por WhatsApp</div>
+      </div>
+      <div class="dec-step">
+        <div class="ds-n">3</div>
+        <div class="ds-l">Lo probás unos días sin riesgo</div>
+      </div>
+    </div>
+
+    <a href="https://wa.me/5492920528440?text=Hola!+Me+gustar%C3%ADa+pedir+un+decant+para+probar+antes+de+comprar.+%C2%BFTienen+esa+opci%C3%B3n%3F+%F0%9F%8C%99"
+       class="btn btn-wa btn-full" style="font-size:15px; padding:16px;">
+      💬 Quiero una muestra
+    </a>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section id="faq" class="fadein">
+  <div class="center" style="margin-bottom:32px;">
+    <span class="label">Todo lo que necesitás saber</span>
+    <h2>Preguntas frecuentes</h2>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Los perfumes son originales de verdad?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p>Sí, 100%. Importamos directamente con documentación oficial. Podemos mostrarte facturas, fotos del packaging original y <strong>códigos de verificación</strong> de cada marca. No vendemos imitaciones ni "inspiraciones" — lo que dice la etiqueta es lo que recibís.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Cuánto duran en la piel realmente?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p>Entre <strong>8 y 24 horas</strong> según el perfume. Los perfumes árabes tienen concentración de fijadores mucho mayor que los europeos. Muchos clientes nos cuentan que al día siguiente todavía se nota en la ropa. También tienen excelente proyección — te huelen antes de que llegues.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Cómo pago?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p><strong>Transferencia bancaria, Mercado Pago</strong> (efectivo, débito o crédito) y efectivo en punto de entrega en Viedma. Todo se coordina por WhatsApp antes de confirmar. Sin sorpresas.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Hacen envíos fuera de Viedma?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p>Sí, enviamos a <strong>todo Argentina</strong> por correo o Andreani. En Viedma y alrededores también hacemos entrega a domicilio. Consultanos el costo de envío a tu zona antes de confirmar — te lo calculamos al instante.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Puedo probar antes de comprar?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p>Sí. Ofrecemos <strong>decants (muestras 2-5ml)</strong> para que pruebes sin arriesgar el costo de la botella. Si estás en Viedma también podés oler el perfume en persona. Solo consultanos por WhatsApp y lo organizamos.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-btn" onclick="faq(this)">
+      ¿Qué pasa si el perfume llega roto o con problemas?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-ans">
+      <p>Nos hacemos cargo. Embalamos con cuidado para envíos, pero si hay algún problema de transporte, <strong>lo resolvemos sin vueltas</strong>. Nos importa que tu experiencia sea perfecta de principio a fin.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section id="testi" class="fadein">
+  <div class="center" style="margin-bottom:32px;">
+    <span class="label">Lo que dicen nuestros clientes</span>
+    <h2>Más de 200 personas<br><em>ya encontraron su perfume</em></h2>
+  </div>
+
+  <!-- Reemplazá estos testimonios con los reales de tus clientes de Instagram -->
+  <div class="testi-card">
+    <div class="t-stars">★★★★★</div>
+    <div class="t-text">"Compré el Club de Nuit y no puedo creer la duración. Me lo puse a las 8 de la mañana y a las 11 de la noche me lo seguían comentando. Imposible no volver."</div>
+    <div class="t-author">
+      <div class="t-avatar">MG</div>
+      <div>
+        <div class="t-name">Matías G.</div>
+        <div class="t-handle">@matiiasg · Viedma</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testi-card">
+    <div class="t-stars">★★★★★</div>
+    <div class="t-text">"Siempre tuve miedo de comprar perfumes sin olerlos antes. Me mandaron el decant, me enamoré del Amber Oud, y compré la botella al día siguiente. La atención es increíble."</div>
+    <div class="t-author">
+      <div class="t-avatar">VL</div>
+      <div>
+        <div class="t-name">Valentina L.</div>
+        <div class="t-handle">@valen.lop · Buenos Aires</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testi-card">
+    <div class="t-stars">★★★★★</div>
+    <div class="t-text">"Me regalaron el Asad para mi cumpleaños. Es el mejor perfume que tuve en mi vida. Vale cada peso — la calidad es brutal comparado con lo que pagás."</div>
+    <div class="t-author">
+      <div class="t-avatar">FR</div>
+      <div>
+        <div class="t-name">Federico R.</div>
+        <div class="t-handle">@fede.rio · Neuquén</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FINAL CTA ─── -->
+<section id="fcta" class="fadein">
+  <span class="label">¿Listo para empezar?</span>
+  <h2>Tu perfume favorito<br><em>te está esperando</em></h2>
+  <div class="divider"></div>
+  <p>Escribinos, contanos qué buscás y te ayudamos a elegir. Sin compromiso, sin presión. Respondemos rápido.</p>
+  <a href="https://wa.me/5492920528440?text=Hola!+Quiero+encontrar+mi+perfume+ideal+%F0%9F%8C%99"
+     class="fcta-btn">
+    💬 Escribirnos por WhatsApp
+  </a>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <span class="logo">Oud <span>Del Sur</span></span>
+  <p>Viedma, Río Negro — Patagonia Argentina</p>
+  <p>Perfumes árabes originales · Importación directa</p>
+  <a href="https://instagram.com/ouddelsurperfumes" class="footer-ig">@ouddelsurperfumes en Instagram</a>
+  <div class="footer-cr">© 2025 Oud Del Sur · Todos los derechos reservados</div>
+</footer>
+
+<!-- ─── FLOATING WA BUTTON ─── -->
+<a id="wa-fab"
+   href="https://wa.me/5492920528440?text=Hola!+Quiero+consultar+sobre+sus+perfumes+%F0%9F%8C%99"
+   target="_blank"
+   rel="noopener"
+   aria-label="Escribirnos por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+/* ─── QUIZ LOGIC ─── */
+const A = {};
+
+const RECO = {
+  hombre: {
+    fresco:  { n:'Asad', b:'Lattafa', p:'$68.000',
+               d:'Fresco, masculino y con base de oud. Ideal para el trabajo y el día a día. Dura más de 12 horas sin retoques. El preferido de los que recién empiezan con perfumería árabe.' },
+    intenso: { n:'Club de Nuit Intense Man', b:'Armaf', p:'$74.000',
+               d:'La alternativa al Creed Aventus que usa todo el mundo. Ahumado, potente, con proyección brutal. Para que te recuerden mucho después de que te fuiste.' },
+    dulce:   { n:'Amber Oud Gold', b:'Al Rehab', p:'$79.999',
+               d:'Cálido, ambarado, con vainilla y oud. El perfume que conquista sin hacer esfuerzo. Envolvente, sensual y muy fácil de usar.' },
+    sofis:   { n:'Oud For Glory', b:'Lattafa', p:'$71.000',
+               d:'Maduro, sofisticado, con oud puro y notas amaderadas secas. Para el hombre que sabe exactamente lo que quiere y no necesita llamar la atención — la llama igual.' }
+  },
+  mujer: {
+    fresco:  { n:'Yara', b:'Lattafa', p:'$65.000',
+               d:'Floral, frutal y alegre. Ideal para el día a día. Deja una estela fresca y femenina donde vayas. El más comentado de nuestras clientas que buscan algo cotidiano.' },
+    intenso: { n:'Shaghaf Oud Aswad', b:'Swiss Arabian', p:'$82.000',
+               d:'Oriental, intenso y misterioso. Para la mujer que quiere impactar desde que entra a una habitación. Magnético, oscuro y difícil de olvidar.' },
+    dulce:   { n:"Bade'e Al Oud for Love", b:'Ard Al Zaafaran', p:'$65.000',
+               d:'Rosas, oud y dulzura envuelta en calidez. Un perfume romántico que seduce sin esfuerzo. El regalo perfecto también.' },
+    sofis:   { n:'Amber Oud Gold', b:'Al Rehab', p:'$79.999',
+               d:'Ambarado, cálido y muy elegante. Con toque femenino aunque es unisex. Para la mujer segura de sí misma que quiere dejar huella.' }
+  },
+  'reg-h': {
+    fresco:  { n:'Asad', b:'Lattafa', p:'$68.000',
+               d:'El regalo seguro para cualquier hombre. Fresco y masculino, perfecto para el día a día. Duración excelente y muy bien recibido siempre.' },
+    intenso: { n:'Club de Nuit Intense Man', b:'Armaf', p:'$74.000',
+               d:'El regalo que impresiona. Potente, moderno y elegante. Lo van a agradecer cada vez que lo usen y van a preguntar qué es.' },
+    dulce:   { n:'Amber Oud Gold', b:'Al Rehab', p:'$79.999',
+               d:'Cálido y ambarado. Gusta a casi todo el mundo. Una opción sofisticada y segura que nunca falla como regalo.' },
+    sofis:   { n:'Oud For Glory', b:'Lattafa', p:'$71.000',
+               d:'Un regalo que dice "sé lo que te gusta". Maduro, sofisticado y muy original. Para alguien especial que merece algo diferente.' }
+  },
+  'reg-m': {
+    fresco:  { n:'Yara', b:'Lattafa', p:'$65.000',
+               d:'Un regalo alegre y muy femenino. Floral y frutal, para usar en el día a día. Gusta a una amplia variedad de gustos. Ideal para cualquier mujer.' },
+    intenso: { n:'Shaghaf Oud Aswad', b:'Swiss Arabian', p:'$82.000',
+               d:'El regalo que sorprende de verdad. Intenso, misterioso y magnético. Para una mujer con personalidad fuerte que disfruta de lo diferente.' },
+    dulce:   { n:"Bade'e Al Oud for Love", b:'Ard Al Zaafaran', p:'$65.000',
+               d:'El regalo romántico por excelencia. Rosas, dulzura y oud. Perfecto para cumpleaños, San Valentín, o simplemente porque sí.' },
+    sofis:   { n:'Amber Oud Gold', b:'Al Rehab', p:'$79.999',
+               d:'Elegante y sofisticado, con toque muy femenino. Un regalo que dice que la conocés de verdad y que querés darle algo con clase.' }
+  }
+};
+
+function pick(el, key, val, next) {
+  A[key] = val;
+  el.parentElement.querySelectorAll('.q-opt').forEach(o => o.classList.remove('sel'));
+  el.classList.add('sel');
+  setTimeout(() => next === 'res' ? showRes() : goStep(next), 320);
+}
+
+function goStep(n) {
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('vis'));
+  document.getElementById('qs' + n).classList.add('vis');
+  const bars = ['qp1','qp2'];
+  bars.forEach((id, i) => {
+    const el = document.getElementById(id);
+    el.className = i < n - 1 ? 'qp-done' : i === n - 1 ? 'qp-active' : '';
+  });
+}
+
+function showRes() {
+  const r = RECO[A.gen]?.[A.est];
+  if (!r) return;
+  document.getElementById('r-name').textContent = r.n;
+  document.getElementById('r-brand').textContent = 'by ' + r.b;
+  document.getElementById('r-desc').textContent = r.d;
+  document.getElementById('r-price').textContent = r.p;
+  const msg = encodeURIComponent(`Hola! Hice el quiz de Oud Del Sur y me recomendaron el ${r.n} de ${r.b} (${r.p}). Me interesa saber más! 🌙`);
+  document.getElementById('r-wa').href = `https://wa.me/5492920528440?text=${msg}`;
+  ['qp1','qp2'].forEach(id => document.getElementById(id).className = 'qp-done');
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('vis'));
+  document.getElementById('qres').classList.add('vis');
+}
+
+function resetQuiz() {
+  A.gen = A.est = undefined;
+  document.getElementById('qres').classList.remove('vis');
+  document.querySelectorAll('.q-opt').forEach(o => o.classList.remove('sel'));
+  goStep(1);
+}
+
+/* ─── FAQ ACCORDION ─── */
+function faq(btn) {
+  const item = btn.closest('.faq-item');
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!open) item.classList.add('open');
+}
+
+/* ─── SCROLL FADE-IN ─── */
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); }});
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fadein').forEach(el => obs.observe(el));
+
+/* ─── SMOOTH SCROLL ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior:'smooth', block:'start' }); }
+  });
+});
+</script>
+
+</body>
+</html>
